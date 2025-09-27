@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Contact form for Vahid Mursaguliyev">
+    <meta name="author" content="Vahid Mursaguliyev">
+    <title>Contact Me - Vahid Mursaguliyev</title>
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="education.html">Education</a> |
+            <a href="schedule.html">Weekly Schedule</a> |
+            <a href="contact.html">Contact Me</a> |
+            <a href="questionnaire.html">Questionnaire</a>
+        </nav>
+    </header>
+
+    <section>
+        <br><br>
+        <form action="mailto:vmursaguliyev20517@ada.edu.az" method="post" enctype="text/plain">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+
+            <label>Hobbies:</label><br>
+            <input type="checkbox" name="hobby" value="Swimming"> Swimming
+            <input type="checkbox" name="hobby" value="Boxing"> Boxing
+            <input type="checkbox" name="hobby" value="Reading"> Reading<br><br>
+
+            <label for="interest">Area of Interest:</label><br>
+            <select id="interest" name="interest">
+                <option value="web">Web Development</option>
+                <option value="cyber">Cybersecurity</option>
+                <option value="ai">AI</option>
+            </select><br><br>
+
+            <input type="submit" value="Send">
+        </form>
+    </section>
+</body>
+</html>
